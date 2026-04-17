@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Duplo Dinâmico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="portfolio-page">
+
+    <section class="welcome-section">
+        <div class="welcome-content">
+            <h1>Criatividade & Tecnologia</h1>
+            <p>Conheça as mentes por trás dos nossos melhores projetos.</p>
+            <a href="#portfolio-area" class="scroll-down">
+                ⬇ Deslize para conhecer
+            </a>
+        </div>
+    </section>
+
+    <section id="portfolio-area" class="portfolio-section">
+        <div class="container">
+            <div class="panel left-panel" onclick="togglePanel(this)">
+                <div class="object">💻</div>
+                <div class="content">
+                    <h2>Alex Silva</h2>
+                    <h3>Desenvolvedor Frontend</h3>
+                    <ul class="skills">
+                        <li>React & Vue.js</li>
+                        <li>Animações Web (GSAP)</li>
+                        <li>Arquitetura CSS</li>
+                    </ul>
+                    <p>Criando interfaces interativas e rápidas para a web moderna com foco em performance.</p>
+                    <button class="close-btn" onclick="closePanels(event)">Voltar</button>
+                </div>
+            </div>
+
+            <div class="panel right-panel" onclick="togglePanel(this)">
+                <div class="object">🎨</div>
+                <div class="content">
+                    <h2>Marina Costa</h2>
+                    <h3>UI/UX Designer</h3>
+                    <ul class="skills">
+                        <li>Figma & Adobe XD</li>
+                        <li>Prototipagem Rápida</li>
+                        <li>Pesquisa de Usuário</li>
+                    </ul>
+                    <p>Desenhando experiências visuais que resolvem problemas reais e encantam os usuários.</p>
+                    <button class="close-btn" onclick="closePanels(event)">Voltar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="dashboard.html" class="nav-button">
+        📊 Ir para Dashboard
+    </a>
+
+    <script src="port.js"></script>
+</body>
